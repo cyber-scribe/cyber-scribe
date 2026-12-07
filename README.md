@@ -9,7 +9,7 @@
 - 🎓 B.Tech IT graduate
 - 💻 Full Stack Developer with experience in React, Node.js, and Java
 - 🧩 Enjoy solving DSA problems and building scalable web applications
-- 🌱 Currently exploring backend architecture and cloud technologies
+- 🌱 Currently exploring backend architecture
 - 🤝 Open to software engineering roles, open-source, and collaborative projects
 
 # 🌐 Socials:

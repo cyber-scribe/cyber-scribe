@@ -44,3 +44,6 @@
 
 # 🏆 Achievements
 <p align="left"><a href="https://holopin.io/@cyberscribe"><img src="https://holopin.me/cyberscribe" alt="@cyberscribe's Holopin badges"/></a></p>
+
+# 🔁Recap 2026
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=cyber-scribe&theme=0)](https://git-wrapped.com/profiles/cyber-scribe)
